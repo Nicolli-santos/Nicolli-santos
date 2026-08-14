@@ -1,16 +1,39 @@
-## Hi there 👋
+# Olá! Eu sou Nicolli 
 
-<!--
-**Nicolli-santos/Nicolli-santos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Estudante de Ciência da Computação na FAM  
+ Estudante de Engenharia de Produção na UNIVESP
 
-Here are some ideas to get you started:
+Atualmente estou construindo minha base em programação, dados e desenvolvimento de software, com foco em transformar conhecimento teórico em projetos práticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Tecnologias
+
+- Python 
+- Java 
+- C 
+- SQL 
+- HTML e CSS 
+- Git e GitHub 
+
+##  Atualmente estudando
+
+- Lógica de programação
+- Estruturas de dados
+- Desenvolvimento de software
+- Banco de dados e SQL
+- Git e GitHub
+- Desenvolvimento de projetos práticos
+
+##  Objetivo
+
+Busco uma oportunidade de estágio em tecnologia para desenvolver minhas habilidades, aprender com profissionais experientes e contribuir em projetos reais.
+
+Estou especialmente interessada em conhecer diferentes áreas da tecnologia antes de definir uma especialização.
+
+##  Projetos
+
+Em construção. Este perfil será atualizado conforme novos projetos forem desenvolvidos.
+
+##  Contato
+
+LinkedIn:
+
