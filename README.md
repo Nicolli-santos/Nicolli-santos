@@ -1,41 +1,26 @@
-# Olá! Eu sou Nicolli 
+# Hi, I'm Nicolli 👋
 
- Estudante de Ciência da Computação na FAM  
- Estudante de Engenharia de Produção na UNIVESP
+Computer Science and Engineering student based in São Paulo, Brazil.
 
-Atualmente estou construindo minha base em programação, dados e desenvolvimento de software, com foco em transformar conhecimento teórico em projetos práticos.
+I'm building a strong foundation in programming, data and software development, turning theory into hands-on projects. I'm looking for an **internship in tech** where I can learn from experienced professionals and contribute to real projects.
 
-##  Tecnologias
+## Featured Projects
 
-- Python 
-- Java 
-- C 
-- SQL 
-- HTML e CSS 
-- Git e GitHub 
+| Project | Description |
+|---|---|
+| [PulseOps-AI](https://github.com/Nicolli-santos/pulseops-ai) | Delivery delay risk analysis and prediction system using Python, MySQL and Machine Learning. |
+| [price-tracker-api](https://github.com/Nicolli-santos/price-tracker-api) | Asynchronous product price monitoring REST API built with Python, FastAPI, PostgreSQL, Celery and Redis. |
+| [flowstock](https://github.com/Nicolli-santos/flowstock) | Inventory management system built with Python. |
+| [study-manager](https://github.com/Nicolli-santos/study-manager) | Study management system in Python, practicing programming fundamentals, data structures and JSON persistence. |
 
-##  Atualmente estudando
+## Tech Stack
 
-- Lógica de programação
-- Estruturas de dados
-- Desenvolvimento de software
-- Banco de dados e SQL
-- Git e GitHub
-- Desenvolvimento de projetos práticos
+Python · Java · C · SQL · HTML · CSS · FastAPI · PostgreSQL · MySQL · Redis · Celery · Git · GitHub
 
-##  Objetivo
+## Currently Learning
 
-Busco uma oportunidade de estágio em tecnologia para desenvolver minhas habilidades, aprender com profissionais experientes e contribuir em projetos reais.
+Data structures · Software development · Databases and SQL · Machine Learning · English for tech
 
-Estou especialmente interessada em conhecer diferentes áreas da tecnologia antes de definir uma especialização.
+## Contact
 
-##  Projetos
-
-Em construção. Este perfil será atualizado conforme novos projetos forem desenvolvidos.
-
-##  Contato
-
-LinkedIn: www.linkedin.com/in/nicolli-oliveira-dos-santos-b70485355
-
- 
-
+[LinkedIn](https://www.linkedin.com/in/nicolli-oliveira-dos-santos-b70485355)
