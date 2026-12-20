@@ -35,5 +35,7 @@ Em construção. Este perfil será atualizado conforme novos projetos forem dese
 
 ##  Contato
 
-LinkedIn:
+LinkedIn: www.linkedin.com/in/nicolli-oliveira-dos-santos-b70485355
+
+ 
 
