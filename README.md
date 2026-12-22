@@ -8,18 +8,18 @@ I'm building a strong foundation in programming, data and software development, 
 
 | Project | Description |
 |---|---|
-| [PulseOps-AI](https://github.com/Nicolli-santos/PulseOps-AI) | Delivery delay risk analysis and prediction system using Python, MySQL and Machine Learning. |
-| [price-tracker-api](https://github.com/Nicolli-santos/price-tracker-api) | Asynchronous product price monitoring REST API built with Python, FastAPI, PostgreSQL, Celery and Redis. |
-| [flowstock](https://github.com/Nicolli-santos/flowstock) | Inventory management system built with Python. |
-| [study-manager](https://github.com/Nicolli-santos/study-manager) | Study management system in Python, practicing programming fundamentals, data structures and JSON persistence. |
+| [PulseOps-AI](https://github.com/Nicolli-santos/PulseOps-AI) | Delivery delay risk analysis and prediction system using Python, MySQL, scikit-learn, FastAPI and Streamlit. |
+| [price-tracker-api](https://github.com/Nicolli-santos/price-tracker-api) | REST API that monitors product prices by scraping web pages and keeps the price history. Built with Python, FastAPI, SQLAlchemy and SQLite. |
+| [flowstock](https://github.com/Nicolli-santos/flowstock) | Inventory management system built with Python, with JSON persistence and low-stock alerts. |
+| [study-manager](https://github.com/Nicolli-santos/study-manager) | Command-line study manager in Python: subjects, grades and tasks saved in JSON. |
 
 ## Tech Stack
 
-Python · Java · C · SQL · HTML · CSS · FastAPI · PostgreSQL · MySQL · Redis · Celery · Git · GitHub
+Python · FastAPI · SQLAlchemy · scikit-learn · Pandas · Streamlit · MySQL · SQLite · Pytest · Git · GitHub
 
 ## Currently Learning
 
-Data structures · Software development · Databases and SQL · Machine Learning · English for tech
+Data structures · Software development · Databases and SQL · Machine Learning · PostgreSQL, Redis and Celery · English for tech
 
 ## Contact
 
